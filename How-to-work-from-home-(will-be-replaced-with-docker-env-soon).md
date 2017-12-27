@@ -12,5 +12,15 @@ where 5556 is a custom binding to map 22 to a local port and 7500 is the port on
 
 # Working with local mongodb instance
 
+go to the base.conf and override the following settings:
 
+e.g.
+`mongodb.uri = "mongodb://localhost:27017/tkplay_dev"`
+
+and download from `http://geolite.maxmind.com/download/geoip/database/GeoLite2-City.mmdb.gz`
+
+and set 
+
+e.g.
+`maxmindDB = "/home/zin/GeoLite2-City.mmdb"`
 
