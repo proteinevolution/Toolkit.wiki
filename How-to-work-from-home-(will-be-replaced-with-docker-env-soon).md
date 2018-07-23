@@ -1,6 +1,11 @@
 At the moment there are two possible ways to work from home.
 One includes submitting job and the other is only suited for basic frontend work:
 
+# Docker (WIP)
+- install docker and docker-compose (should be included in regular docker installation)
+- run `docker-compose build`
+- run `docker-compose up`
+
 # Working via ssh tunnel
 go to Henry Vogt and get cgw access, then 
 
