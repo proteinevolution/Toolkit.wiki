@@ -5,6 +5,8 @@ One includes submitting job and the other is only suited for basic frontend work
 - install docker and docker-compose (should be included in regular docker installation)
 - run `docker-compose build`
 - run `docker-compose up`
+- You need to provide the following environment variables:
+    - MODELLER_KEY
 
 # Working via ssh tunnel
 go to Henry Vogt and get cgw access, then 
