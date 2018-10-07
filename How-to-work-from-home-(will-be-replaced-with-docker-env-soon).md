@@ -3,6 +3,9 @@ One includes submitting job and the other is only suited for basic frontend work
 
 # Docker (WIP)
 - install docker and docker-compose (should be included in regular docker installation)
+- copy conf/template.env to conf/.env and be sure to set the following parameters:
+  - SUBMIT_MODE = [LOCAL, SGE]
+  - MONGODB_URI = <mongo uri, e.g. mongodb://172.18.0.2:27017/tkplay_dev>
 - run `docker-compose build`
 - run `docker-compose up`
 - You need to provide the following environment variables:
@@ -19,15 +22,15 @@ where 5556 is a custom binding to map 22 to a local port and 7500 is the port on
 
 # Working with local mongodb instance
 
-go to the base.conf and override the following settings:
+Set the MONGODB_URI environment variable before running the toolkit.
 
 e.g.
-`mongodb.uri = "mongodb://localhost:27017/tkplay_dev"`
+`"mongodb://localhost:27017/tkplay_dev"`
 
 and download from `http://geolite.maxmind.com/download/geoip/database/GeoLite2-City.mmdb.gz`
 
-and set 
+and set MAXMIND_DB environment variable
 
 e.g.
-`maxmindDB = "/home/zin/GeoLite2-City.mmdb"`
+`"/home/zin/GeoLite2-City.mmdb"`
 
