@@ -1,4 +1,4 @@
-This whole process is not necessary when using docker as described in "How to work from home".
+(This whole process is not necessary when using docker as described in "How to Work from Home".)
 
 * git clone https://github.com/felixgabler/maxmind-geoip2-scala.git
 * cd maxmind-geoip2-scala
