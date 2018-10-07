@@ -4,8 +4,8 @@ One includes submitting job and the other is only suited for basic frontend work
 # Docker (WIP)
 - install docker and docker-compose (should be included in regular docker installation)
 - copy conf/template.env to conf/.env and be sure to set the following parameters:
-  - SUBMIT_MODE = [LOCAL, SGE]
-  - MONGODB_URI = <mongo uri, e.g. mongodb://172.18.0.2:27017/tkplay_dev>
+  - `SUBMIT_MODE = [LOCAL, SGE]`
+  - `MONGODB_URI = <mongo uri, e.g. mongodb://172.18.0.2:27017/tkplay_dev>`
 - run `docker-compose build`
 - run `docker-compose up`
 - You need to provide the following environment variables:
