@@ -5,7 +5,7 @@ One includes submitting job and the other is only suited for basic frontend work
 - install docker and docker-compose (should be included in regular docker installation)
 - copy conf/template.env to conf/.env and be sure to set the following parameters:
   - `SUBMIT_MODE = [LOCAL, SGE]`
-  - `MONGODB_URI = <mongo uri, e.g. mongodb://172.18.0.3:27017/tkplay_dev>`
+  - `MONGODB_URI = <mongo uri, e.g. mongodb://174.18.0.3:27017/tkplay_dev>`
 - run `docker-compose up`
 
 # Working via ssh tunnel
