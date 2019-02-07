@@ -4,7 +4,8 @@ At the moment there are three possible ways to work from outside the MPI.
 Currently only KAlign, Clustal Omega and PSIBlast are available (but no database yet).
 Here is how to run our containers:
 - install docker and docker-compose (should be included in regular docker installation)
-- run `docker-compose run --service-ports toolkit` from inside the root folder
+- run `docker-compose run --service-ports toolkit` from inside the root folder to launch the containers
+- on the sbt shell use 'run 1234' to start the toolkit
 
 # Working via ssh tunnel
 If you have CGW access to the MPI servers, you can tunnel via ssh. 
