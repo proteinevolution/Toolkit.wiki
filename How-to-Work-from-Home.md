@@ -6,7 +6,7 @@ Two includes submitting job and the other is only suited for basic frontend work
 - run `docker-compose up` from inside the root folder
 
 # Working via ssh tunnel
-go to Henry Vogt and get cgw access, then 
+If you have CGW access to the MPI servers, you can tunnel via ssh. 
 
 e.g.
 
@@ -16,14 +16,14 @@ where 5556 is a custom binding to map 22 to a local port and 7500 is the port on
 
 # Working with local mongodb instance
 
-Set the MONGODB_URI environment variable before running the toolkit.
+Set the MONGODB_URI environment variable before running the toolkit, or you can use the application-ext.conf to set `mongodb.uri`.
 
 e.g.
 `"mongodb://localhost:27017/tkplay_dev"`
 
-and download from `http://geolite.maxmind.com/download/geoip/database/GeoLite2-City.mmdb.gz`
+You also need to download a file from `http://geolite.maxmind.com/download/geoip/database/GeoLite2-City.mmdb.gz`
 
-and set MAXMIND_DB environment variable
+and set MAXMIND_DB environment variable to its path
 
 e.g.
 `"/home/zin/GeoLite2-City.mmdb"`
