@@ -1,6 +1,6 @@
 At the moment there are three possible ways to work from outside the MPI.
 
-# Docker
+# Docker (currently broken)
 Currently only KAlign, Clustal Omega and PSIBlast are available (but no database yet).
 Here is how to run our containers:
 - install docker and docker-compose (should be included in regular docker installation)
