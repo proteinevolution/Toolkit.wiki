@@ -5,7 +5,9 @@ Our docker containers are supposed to allow for a comfortable way of working rem
 Currently only KAlign, Clustal Omega and PSIBlast are available inside the containers (but no database yet).\
 There are basically two ways how to run our containers.
 ### Production
+- open the `docker-compose.yml` and uncomment as specified by the `[UP]` lines. 
 - run `docker-compose up` from inside the root folder to launch all container with logging available from each of them.
+
 ### Development
 During development, it makes sense to run frontend and backend in different shells. This way it won't be necessary to restart all containers on failure.\
 Backend container with sbt shell:
