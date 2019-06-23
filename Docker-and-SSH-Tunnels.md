@@ -26,9 +26,9 @@ If you have CGW access to the MPI servers, you can tunnel via ssh.
 
 e.g.
 
-`ssh -fN -L 5556:olt.eb.local:22 -L 7500:olt.eb.local:7500 snam@cgw.tuebingen.mpg.de`
+`ssh -fN -L 5556:olt.eb.local:22 -L 8080:olt.eb.local:8080 snam@cgw.tuebingen.mpg.de`
 
-where 5556 is a custom binding to map 22 to a local port and 7500 is the port on which the toolkit instance runs (for the new frontend, you also have to forward the corresponding port).
+where 5556 is a custom binding to map 22 to a local port and 8080 is the port on which the toolkit frontend instance runs (if you also want access to the backend on top of the proxy through the frontend, you also have to forward the corresponding port).
 
 If you work with IntelliJ IDEA, you can set it up to automatically upload your changes to a remote server via SFTP (`Tools -> Deployment`). This way you can edit files on your local machine but also test your changes live on the MPI servers.
 
