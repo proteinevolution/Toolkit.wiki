@@ -4,12 +4,18 @@ At the moment there are three possible ways to work from outside the MPI.
 Our docker containers are supposed to allow for a comfortable way of working remotely.\
 Currently only KAlign, Clustal Omega and PSIBlast are available inside the containers (but no database yet).\
 There are basically two ways how to run our containers.
-### Regular run
+### Production
 - run `docker-compose up` from inside the root folder to launch all container with logging available from each of them.
-### SBT shell (for backend work)
-- run `docker-compose run --service-ports backend` from inside the root folder to launch the containers with a sbt shell opened on the backend container. You will only be able to see logging from the backend.
-- on the sbt shell use 'run 1234' to start the toolkit.\
-This is recommended if you work on the backend => failures should not need all the containers to restart
+### Development
+During development, it makes sense to run frontend and backend in different shells. This way it won't be necessary to restart all containers on failure.\
+Backend container with sbt shell:
+- run `docker-compose run --service-ports backend` from inside the root folder. This will launch the backend and the database containers with a sbt shell opened on the backend container. You will only be able to see logging from the backend.
+- on the sbt shell use 'run 1234' to start the toolkit.
+
+To start the frontend with bash access:
+- run `docker-compose run --service-ports frontend` from inside the root folder
+- on the bash run 'yarn install' to install necessary frontend dependencies.
+- on the bash run 'yarn run serve' to start the frontend.
 
 # Working via ssh tunnel
 If you have CGW access to the MPI servers, you can tunnel via ssh. 
