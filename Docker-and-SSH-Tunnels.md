@@ -3,7 +3,6 @@ At the moment there are three possible ways to work from outside the MPI.
 # Docker (does not always work 100%)
 Our docker containers are supposed to allow for a comfortable way of working remotely.\
 Currently only KAlign, Clustal Omega and PSIBlast are available inside the containers (but no database yet).\
-The frontend will be accessible at `http://localhost:8080/`\
 There are basically two ways how to run our containers.
 ### Production
 - run `docker-compose up` from inside the root folder to launch all container with logging available from each of them.
@@ -17,6 +16,8 @@ To start the frontend with bash access:
 - run `docker-compose run --service-ports frontend` from inside the root folder
 - on the bash run `yarn install` to install necessary frontend dependencies.
 - on the bash run `yarn run serve` to start the frontend.
+
+The frontend will be accessible at `http://localhost:8080/`.
 
 # Working via ssh tunnel
 If you have CGW access to the MPI servers, you can tunnel via ssh. 
