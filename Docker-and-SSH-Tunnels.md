@@ -3,6 +3,7 @@ At the moment there are three possible ways to work from outside the MPI.
 # Docker (does not always work 100%)
 Our docker containers are supposed to allow for a comfortable way of working remotely.\
 Currently only KAlign, Clustal Omega and PSIBlast are available inside the containers (but no database yet).\
+The frontend will be accessible at `http://localhost:8080/`\
 There are basically two ways how to run our containers.
 ### Production
 - run `docker-compose up` from inside the root folder to launch all container with logging available from each of them.
