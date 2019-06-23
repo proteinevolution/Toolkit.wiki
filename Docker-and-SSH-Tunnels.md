@@ -10,12 +10,12 @@ There are basically two ways how to run our containers.
 During development, it makes sense to run frontend and backend in different shells. This way it won't be necessary to restart all containers on failure.\
 Backend container with sbt shell:
 - run `docker-compose run --service-ports backend` from inside the root folder. This will launch the backend and the database containers with a sbt shell opened on the backend container. You will only be able to see logging from the backend.
-- on the sbt shell use 'run 1234' to start the toolkit.
+- on the sbt shell use `run 1234` to start the toolkit.
 
 To start the frontend with bash access:
 - run `docker-compose run --service-ports frontend` from inside the root folder
-- on the bash run 'yarn install' to install necessary frontend dependencies.
-- on the bash run 'yarn run serve' to start the frontend.
+- on the bash run `yarn install` to install necessary frontend dependencies.
+- on the bash run `yarn run serve` to start the frontend.
 
 # Working via ssh tunnel
 If you have CGW access to the MPI servers, you can tunnel via ssh. 
