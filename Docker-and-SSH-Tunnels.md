@@ -32,6 +32,8 @@ where 5556 is a custom binding to map 22 to a local port and 8080 is the port on
 
 If you work with IntelliJ IDEA, you can set it up to automatically upload your changes to a remote server via SFTP (`Tools -> Deployment`). This way you can edit files on your local machine but also test your changes live on the MPI servers.
 
+It is also possible to use Remote Debug by running the toolkit with a debug flag, i.e. `sbt -jvm-debug 5005 shell` and attaching to that port (after forwarding it through a SSH tunnel).
+
 # Working with local mongodb instance
 
 Set the MONGODB_URI environment variable before running the toolkit, or you can use the application-ext.conf to set `mongodb.uri`.
