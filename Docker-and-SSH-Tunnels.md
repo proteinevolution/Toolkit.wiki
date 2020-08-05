@@ -17,7 +17,7 @@ Backend container with sbt shell:
 To start the frontend with bash access:
 - run `docker-compose run --service-ports frontend` from inside the root folder
 - on the bash run `yarn install` to install necessary frontend dependencies.
-- make sure that your .env.development.local (if it exists) uses the right ports (http/ws://localhost:9000).
+- make sure that your `.env.development.local` (if it exists) uses the right ports (http/ws://localhost:9000).
 - on the bash run `yarn run serve` to start the frontend.
 
 The frontend will be accessible at `http://localhost:8080/`.
