@@ -27,7 +27,9 @@ If you have CGW access to the MPI servers, you can tunnel via ssh.
 
 e.g.
 
-`ssh -fN -L 5556:olt.eb.local:22 -L 8080:olt.eb.local:8080 snam@cgw.tuebingen.mpg.de`
+`ssh -L 5556:olt.eb.local:22 fgabler@cgw.tuebingen.mpg.de`
+
+`ssh -L 8080:olt.eb.local:8080 fgabler@cgw.tuebingen.mpg.de`
 
 where 5556 is a custom binding to map 22 to a local port and 8080 is the port on which the toolkit frontend instance runs (if you also want access to the backend on top of the proxy through the frontend, you also have to forward the corresponding port).
 
