@@ -11,7 +11,7 @@ https://www.mongodb.com/docs/manual/release-notes/5.0-upgrade-standalone/
 => should be old version
 2. Stop mongod: `service mongod stop`
 
-## Update Version
+## Update version
 Refer to: https://www.mongodb.com/docs/v5.0/tutorial/install-mongodb-on-ubuntu/
 
 ### Balata
@@ -19,6 +19,8 @@ Refer to: https://www.mongodb.com/docs/v5.0/tutorial/install-mongodb-on-ubuntu/
 2. Create list file for MongoDB: `echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu bionic/mongodb-org/5.0 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-5.0.list`
 3. Reload packages: `apt update`
 4. Update MongoDB: `apt install -y mongodb-org`
+5. Check versions of mongo and mongod with `--version`
+6. If this did not update the version, reinstall with: `apt-get purge mongodb-org* && apt install -y mongodb-org`
 
 ### Rye
 1. Download new mongo version into `~/mongodb/sources`:
