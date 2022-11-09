@@ -3,7 +3,7 @@
 ### Always update step by step! The links change depending on the MongoDB version and the operating system version!
 
 In-Depth instructions:
-https://www.mongodb.com/docs/manual/release-notes/5.0-upgrade-standalone/
+https://www.mongodb.com/docs/manual/release-notes/6.0-upgrade-standalone/
 
 ## Stop old installation
 1. Check feature capabilities are set correctly in authenticated mongo shell
@@ -12,11 +12,11 @@ https://www.mongodb.com/docs/manual/release-notes/5.0-upgrade-standalone/
 2. Stop mongod: `service mongod stop`
 
 ## Update version
-Refer to: https://www.mongodb.com/docs/v5.0/tutorial/install-mongodb-on-ubuntu/
+Refer to: https://www.mongodb.com/docs/v6.0/tutorial/install-mongodb-on-ubuntu/
 
 ### Balata
-1. Import public key: `wget -qO - https://www.mongodb.org/static/pgp/server-5.0.asc | apt-key add -`
-2. Create list file for MongoDB: `echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu bionic/mongodb-org/5.0 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-5.0.list`
+1. Import public key: `wget -qO - https://www.mongodb.org/static/pgp/server-6.0.asc | apt-key add -`
+2. Create list file for MongoDB: `echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu bionic/mongodb-org/6.0 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-6.0.list`
 3. Reload packages: `apt update`
 4. Update MongoDB: `apt install -y mongodb-org`
 5. Check versions of mongo and mongod with `--version`
@@ -34,7 +34,7 @@ Refer to: https://www.mongodb.com/docs/v5.0/tutorial/install-mongodb-on-ubuntu/
 ## Start new installation
 1. Start mongod: `service mongod start`
 2. Set new feature capabilities in authenticated mongo shell
-`db.adminCommand( { setFeatureCompatibilityVersion: "5.0" } )`
+`db.adminCommand( { setFeatureCompatibilityVersion: "6.0" } )`
 3. Check feature capabilities are set correctly in authenticated mongo shell
 `db.adminCommand( { getParameter: 1, featureCompatibilityVersion: 1 } )`
 => should be new version
